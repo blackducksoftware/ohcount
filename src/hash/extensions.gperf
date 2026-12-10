@@ -30,6 +30,7 @@ bf, LANG_BRAINFUCK
 bfpp, LANG_BFPP
 bi, DISAMBIGUATE("basic")
 bmp, BINARY
+blyx, LANG_BLYX
 bmx, LANG_BLITZMAX
 boo, LANG_BOO
 c, LANG_C

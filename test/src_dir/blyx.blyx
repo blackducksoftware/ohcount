@@ -1,0 +1,13 @@
+/*
+ * Blyx example program for Ohcount
+ */
+// Line comments work too
+fn add(a: i64, b: i64) -> i64 {
+    return a + b;
+}
+
+fn main() {
+    let url = "https://www.blyx-lang.space // not a comment";
+    let sum = add(20, 22);
+    println!(url, sum);
+}

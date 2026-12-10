@@ -9,6 +9,7 @@
 #include "../parsers/awk.h"
 #include "../parsers/bat.h"
 #include "../parsers/blitzmax.h"
+#include "../parsers/blyx.h"
 #include "../parsers/boo.h"
 #include "../parsers/brainfuck.h"
 #include "../parsers/bfpp.h"
@@ -123,6 +124,7 @@ automake, parse_automake
 awk, parse_awk
 bat, parse_bat
 blitzmax, parse_blitzmax
+blyx, parse_blyx
 boo, parse_boo
 brainfuck, parse_brainfuck
 bfpp, parse_bfpp
