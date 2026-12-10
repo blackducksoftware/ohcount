@@ -254,6 +254,10 @@ void test_detector_rust(){
   ASSERT_NODETECT("renderscript.rs");
 }
 
+void test_detector_blyx(){
+  ASSERT_DETECT(LANG_BLYX, "blyx.blyx");
+}
+
 void test_detector_ampl(){
   ASSERT_DETECT(LANG_AMPL, "foo.run");
 }
@@ -287,6 +291,7 @@ void all_detector_tests() {
   test_detector_puppet();
   test_detector_genie();
   test_detector_rust();
+  test_detector_blyx();
   test_detector_ampl();
   test_non_existent_file();
 }

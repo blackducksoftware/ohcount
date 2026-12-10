@@ -18,6 +18,7 @@
 #define LANG_BFPP "bfpp"
 #define LANG_BAT "bat"
 #define LANG_BLITZMAX "blitzmax"
+#define LANG_BLYX "blyx"
 #define LANG_BOO "boo"
 #define LANG_C "c"
 #define LANG_CHAISCRIPT "chaiscript"
