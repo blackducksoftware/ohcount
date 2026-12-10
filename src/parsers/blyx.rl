@@ -66,12 +66,14 @@ enum {
     '"' @code (
       escaped_newline %{ entity = INTERNAL_NL; } %blyx_ccallback
       |
+      newline %{ entity = INTERNAL_NL; } %blyx_ccallback
+      |
       ws
       |
-      [^\t "\\] @code
+      [^\r\n\f\t "\\] @code
       |
       '\\' nonnewline @code
-    )* '"';
+    )* '"' @code;
   blyx_sq_str =
     '\'' @code (
       [^\r\n\f'\\] @code
